@@ -357,7 +357,7 @@ protocol; the ViT-T combinations and RG-LNS values are from our experiments.
 
 Competing methods on ImageNet-LSEJ were reproduced for the paper. The compact
 records for our reported runs are inventoried in
-[`results/reference/`](results/reference/README.md).
+[`results/reference/`](results/reference/).
 
 [pomeranz]: https://doi.org/10.1109/CVPR.2011.5995331
 [ga]: https://doi.org/10.1109/CVPR.2013.231
@@ -375,6 +375,25 @@ records for our reported runs are inventoried in
 On the ImageNet-LSEJ failures used for our analysis, RG-LNS repairs
 19.3–42.1% of failures attributed to region shift and 13.9–26.8% of those
 attributed to local ambiguity across the three baselines.
+
+### Fallback Rate
+
+When no reliable component contains at least $M=4$ pieces, RG-LNS skips the
+destroy–repair search and retains the current layout, including any automatic
+partial-layout completion. The following counts and percentages use each
+complete test split as the denominator, with one destroy–repair pass.
+
+| Dataset | Test puzzles | Gallagher | Pomeranz | LP |
+|:--|--:|--:|--:|--:|
+| GAP-3 | 3,000 | 258 (8.60%) | 139 (4.63%) | 335 (11.17%) |
+| GAP-5 | 3,000 | 156 (5.20%) | 64 (2.13%) | 192 (6.40%) |
+| JPwLEG-5 | 2,000 | 9 (0.45%) | 0 (0.00%) | 12 (0.60%) |
+| ImageNet-LSEJ-10x10-2px | 2,000 | 0 (0.00%) | 0 (0.00%) | 2 (0.10%) |
+| ImageNet-LSEJ-10x10-5px | 2,000 | 5 (0.25%) | 6 (0.30%) | 24 (1.20%) |
+
+These statistics are computed from the saved runs in
+[`results/reference/`](results/reference/). They exclude cases where
+the search runs but accepts no update.
 
 ## Citation
 
