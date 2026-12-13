@@ -4,6 +4,7 @@
 
 **Paper status:** Under review at ICASSP 2027.
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.12512-b31b1b.svg)](https://arxiv.org/abs/2612.12512)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 RG-LNS combines learned visual compatibility with reliability-guided large
@@ -397,7 +398,17 @@ the search runs but accepts no update.
 
 ## Citation
 
-Citation information will be added with the public paper release.
+```bibtex
+@misc{ye2026rglns,
+  title={Reliability-Guided Large Neighborhood Search for Eroded Jigsaw Puzzle Reassembly},
+  author={Changxin Ye and Xinyu Ye and Xinyi Xu and Junbao Zhuo},
+  year={2026},
+  eprint={2612.12512},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2612.12512}
+}
+```
 
 ## Acknowledgments
 
