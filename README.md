@@ -7,6 +7,11 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2612.12512-b31b1b.svg)](https://arxiv.org/abs/2612.12512)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+> **Research Question**
+>
+> When visual perception is limited, what types of errors commonly occur in
+> jigsaw puzzle reassembly, and to what extent can spatial reasoning correct them?
+
 RG-LNS combines learned visual compatibility with reliability-guided large
 neighborhood search for eroded jigsaw puzzle reassembly. A ViT-Tiny (ViT-T)
 model learns directional compatibility between pieces, and RG-LNS refines
